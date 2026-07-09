@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="theme-color" content="#05060a" />
+    <title>3D脱出ゲーム</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <!-- HUD -->
+      <div id="hud">
+        <div id="timer">00:00</div>
+        <div id="codes">
+          <span class="code-slot" data-slot="0">?</span>
+          <span class="code-slot" data-slot="1">?</span>
+          <span class="code-slot" data-slot="2">?</span>
+        </div>
+      </div>
+
+      <div id="crosshair"></div>
+
+      <button id="interact-btn">
+        <span id="interact-label">調べる</span>
+      </button>
+
+      <div id="joystick-zone">
+        <div id="joystick-base">
+          <div id="joystick-nub"></div>
+        </div>
+      </div>
+
+      <div id="look-zone"></div>
+
+      <div id="message-toast"></div>
+
+      <div id="start-overlay">
+        <h1>3D 脱出ゲーム</h1>
+        <p>不思議な屋敷に閉じ込められてしまった。<br />3つのメモを見つけて、出口のキーパッドを解錠しよう。</p>
+        <div class="hint-block">
+          <p><strong>操作方法</strong></p>
+          <p>左側をドラッグ：移動 ／ 右側をドラッグ：視点回転</p>
+          <p>光るオブジェクトに近づいて「調べる」をタップ</p>
+        </div>
+        <button id="start-btn">スタート</button>
+      </div>
+
+      <div id="win-overlay" class="hidden">
+        <h1>ESCAPE!</h1>
+        <p id="win-time"></p>
+        <button id="restart-btn">もう一度遊ぶ</button>
+      </div>
+
+      <div id="rotate-overlay">
+        <div>
+          <p>📱</p>
+          <p>このゲームは縦持ちでお楽しみください</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
